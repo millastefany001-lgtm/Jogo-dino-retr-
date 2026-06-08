@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arthur Dino Pixel 🦖🕹️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="arcade-machine">
+        <!-- PLACAR ARCADE -->
+        <div class="score-board">
+            <div class="score-box">SCORE: <span id="score">0000</span></div>
+            <div class="score-box high">HI-SCORE: <span id="high-score">0000</span></div>
+        </div>
+
+        <!-- A TELA DO FLIPERAMA (Onde a pixel art ganha vida) -->
+        <canvas id="gameCanvas" width="600" height="200"></canvas>
+
+        <!-- TELAS DE MENUS -->
+        <div id="overlay-screen" class="overlay">
+            <h1 id="game-title">DINO RETRÔ</h1>
+            <p id="game-message">AJUDE O ARTHUR A BATER O RECORDE!</p>
+            <p class="blink">PRESSE ESPAÇO PARA JOGAR</p>
+            <button id="start-btn">START BUTTON</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
